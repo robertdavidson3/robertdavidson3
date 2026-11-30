@@ -1,16 +1,48 @@
-## Hi there 👋
+# Robert Davidson
+### Business Intelligence & Data Analytics Professional
 
-<!--
-**robertdavidson3/robertdavidson3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Data analytics professional with 14 years of state government experience, specializing in business intelligence, executive reporting, performance measurement, and data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about transforming complex datasets into meaningful, actionable insights through interactive dashboards, automated data integration, and geospatial analysis.
+
+## Technical Expertise
+
+- Microsoft Power BI
+- DAX & Power Query (M)
+- SQL
+- REST API Integration
+- Data Modeling & Semantic Models
+- Data Transformation & Automation
+- ArcGIS & Geospatial Analytics
+- Executive Dashboards
+- KPI & Performance Measurement
+
+## Portfolio Projects
+
+The following independent analytics projects are planned or under development using publicly available data.
+
+| Project | Data Source |
+|---|---|
+| Regional Labor Market Analysis | Bureau of Labor Statistics |
+| Population & Demographics Explorer | U.S. Census Bureau |
+| National Weather Command Center | National Weather Service |
+| Highway Safety Analytics | Public Transportation Data |
+| U.S. Infrastructure & Outage Monitor | Department of Energy & Other Public Sources |
+
+## Professional Interests
+
+- Business Intelligence & Analytics
+- Data Strategy & Leadership
+- Public Sector Analytics
+- Economic & Workforce Development
+- Infrastructure & Operational Intelligence
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/robertdavidson3)
+
+---
+
+*Turning complex data into actionable intelligence.*
